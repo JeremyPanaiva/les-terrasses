@@ -1,0 +1,4 @@
+/* Ajustements propres aux Terrasses de Saint-Cannat (copiés après le gabarit). */
+/* Cormorant a des chiffres « à l'ancienne » : on force des chiffres alignés pour les prix et la note. */
+body { font-variant-numeric: lining-nums; }
+.prices dd, .figures strong, .score-num, .price, .infos a[href^="tel:"] { font-variant-numeric: lining-nums tabular-nums; }
